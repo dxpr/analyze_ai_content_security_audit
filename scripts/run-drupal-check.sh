@@ -47,8 +47,7 @@ fi
 composer require drupal/statistics --no-interaction
 
 # Install the matching Analyze branch until the new batch API is released.
-composer config repositories.dxpr-analyze vcs https://github.com/dxpr/analyze.git --no-interaction
-composer require "dxpr/analyze:1.1.x-dev" drupal/ai drupal/views_color_scales --no-interaction || exit 1
+composer require "drupal/analyze:^1.5" drupal/ai drupal/views_color_scales --no-interaction || exit 1
 
 # Install PHPStan extensions for Drupal 11 and Drush for command analysis
 composer require --dev phpstan/phpstan mglaman/phpstan-drupal phpstan/phpstan-deprecation-rules drush/drush --with-all-dependencies --no-interaction
